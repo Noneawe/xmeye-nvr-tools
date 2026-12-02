@@ -111,4 +111,6 @@ run.
 
 ## License
 
-[MIT](LICENSE)
+[GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0). Any version you distribute, or offer to users over a network, must be released
+under the same license with its complete source code; it cannot be used in closed-source projects. Copies obtained earlier under the MIT license
+remain MIT for those versions; the AGPL applies to this and later versions.
