@@ -25,6 +25,12 @@ container, audio and two-way talk, thumbnails, safe configuration reads and writ
 status, push events, clock and time zone, and a list of open questions. Each statement says whether it was verified on a live recorder.
 
 
+## Python library and tests
+
+[`xmeye_dvrip.py`](xmeye_dvrip.py) is a single-file, standard-library-only DVRIP client (login, config, file search, day map, playback by name or time,
+seek, speed, download, live, audio, alarms, status pushes). It has 27 unit tests against a fake recorder (no hardware needed) and opt-in read-only
+integration tests for your own recorder. See [docs/library.md](docs/library.md).
+
 ## Requirements
 
 - Python 3.10+

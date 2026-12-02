@@ -1,0 +1,11 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python -W ignore -I tests/test_xmeye_dvrip.py
+      - run: python -I tests/test_playback_frames.py
