@@ -1,6 +1,6 @@
 # `xmeye_dvrip.py`: a small DVRIP client library
 
-A single-file, standard-library-only Python client for the protocol described in this folder. It is separate from the standalone scripts in `scripts/`
+A single-file, standard-library-only Python client for the protocol described in this folder. It is separate from the standalone scripts in `scripts/` and the analysis tools in `tools/`
 (it does not change them) and is meant as a reference implementation and a base for new tools. Python 3.10+. `ffmpeg` is used only for JPEG snapshots.
 
 ```python

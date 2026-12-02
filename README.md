@@ -17,6 +17,23 @@ login/hash details, known firmware limitations) live in
 [ha-xmeye-nvr's `PROTOCOL_NOTES.md`](https://github.com/Noneawe/ha-xmeye-nvr/blob/main/PROTOCOL_NOTES.md)
 rather than being duplicated here.
 
+## What's new
+
+- **Protocol documentation** in [`docs/`](docs/README.md): playback and seek, the per-minute day map, main/sub streams, live media and audio, thumbnails,
+  configuration reads and writes, accounts and rights, device status and clock.
+- **Reference client** [`xmeye_dvrip.py`](xmeye_dvrip.py) with 27 offline tests, read-only integration tests and CI.
+- **Protocol tools** in [`tools/`](tools/README.md): PCAP analyser, config dump and diff, and eleven live probes (playback, seek, pause, speed, multi-channel).
+- **Android viewer** (private project) built on the same findings: day timeline, multi-camera playback, seek and speed, thumbnails, 15 languages.
+
+## Repository layout
+
+| Path | Contents |
+|---|---|
+| `scripts/` | Task-oriented command-line scripts: discovery, live monitoring, snapshots, archive download |
+| `tools/` | Protocol analysis: PCAP analyser, config dump/diff, live probes |
+| `xmeye_dvrip.py`, `tests/` | Reference client library and its tests |
+| `docs/` | Protocol documentation |
+
 ## Protocol documentation
 
 The [`docs/`](docs/README.md) folder documents the DVRIP protocol for anyone who wants to build a client or extend these tools: wire format and
@@ -31,6 +48,11 @@ status, push events, clock and time zone, and a list of open questions. Each sta
 seek, speed, download, live, audio, alarms, status pushes). It has 27 unit tests against a fake recorder (no hardware needed) and opt-in read-only
 integration tests for your own recorder. See [docs/library.md](docs/library.md).
 
+## Protocol tools
+
+[`tools/`](tools/README.md) holds a PCAP analyser (`dvrip_pcap.py`), a config dump/diff pair, and read-only live probes for playback, seek, pause, speed and
+multi-channel behaviour, all built on the library. Credentials are read from `XMEYE_*` environment variables.
+
 ## Requirements
 
 - Python 3.10+
@@ -42,7 +64,7 @@ integration tests for your own recorder. See [docs/library.md](docs/library.md).
   pip install -r requirements.txt
   ```
 
-All scripts take `--host`/`--user`/`--password` on the command line — none
+All scripts in `scripts/` take `--host`/`--user`/`--password` on the command line — none
 of them have credentials or IPs hardcoded. Run any script with `--help` for
 its full option list; each also has a detailed module docstring explaining
 what it does and why.
