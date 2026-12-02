@@ -17,6 +17,14 @@ login/hash details, known firmware limitations) live in
 [ha-xmeye-nvr's `PROTOCOL_NOTES.md`](https://github.com/Noneawe/ha-xmeye-nvr/blob/main/PROTOCOL_NOTES.md)
 rather than being duplicated here.
 
+## Protocol documentation
+
+The [`docs/`](docs/README.md) folder documents the DVRIP protocol for anyone who wants to build a client or extend these tools: wire format and
+return codes, playback and seek (`Locate`, speed, by-time playback, download), the per-minute day map and calendar, live streams and the frame
+container, audio and two-way talk, thumbnails, safe configuration reads and writes (what a recorder really stores), accounts and rights, device
+status, push events, clock and time zone, and a list of open questions. Each statement says whether it was verified on a live recorder.
+
+
 ## Requirements
 
 - Python 3.10+
