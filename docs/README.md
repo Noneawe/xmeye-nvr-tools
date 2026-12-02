@@ -15,6 +15,7 @@ Behaviour on other firmwares may differ; when you find a difference, please open
 | [configuration.md](configuration.md) | Reading and writing config groups safely, what persists, encode settings, sub-stream recording, network groups, rights needed |
 | [accounts-and-rights.md](accounts-and-rights.md) | Users, groups, rights, password forms, what was run live |
 | [device-status.md](device-status.md) | Device info, disks, channel status, online users, logs, push alarms and status pushes, clock and time zone, camera abilities |
+| [library.md](library.md) | The `xmeye_dvrip.py` reference client and its tests |
 | [open-questions.md](open-questions.md) | What is still unknown, and operations that are deliberately avoided |
 
 ## Conventions
